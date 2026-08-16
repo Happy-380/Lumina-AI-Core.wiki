@@ -36,7 +36,7 @@ You can also override model files and port mappings via options.ModelFiles / opt
 
 ---
 
-2. Service Lifecycle (Async Initialization)
+## 2. Service Lifecycle (Async Initialization)
 
 ```csharp
 await using var service = new LlamaChatService(options); // Constructor does memory init only, no process start
@@ -47,7 +47,7 @@ await service.DisposeAsync();                             // Cleans up processes
 
 ---
 
-3. Importing External Context
+## 3. Importing External Context
 
 ```csharp
 // Import entire history (JSON array)
@@ -67,7 +67,7 @@ JArray history = service.CurrentHistory;
 
 ---
 
-4. Sending Messages and Receiving Responses
+## 4. Sending Messages and Receiving Responses
 
 ```csharp
 // Method 1: Return value (recommended)
@@ -90,9 +90,9 @@ If ConfirmCallback is not injected, AI's computer control operations are rejecte
 
 ---
 
-5. Complete Usage Example (Console Host)
+## 5. Complete Usage Example (Console Host)
 
-5.1 Referencing the Library
+### 5.1 Referencing the Library
 
 Add a reference in your host project's csproj (WinForms / WPF / ASP.NET Core / Console):
 
@@ -122,7 +122,7 @@ Referencing the library does NOT automatically copy content files. You need to c
 </ItemGroup>
 ```
 
-5.2 Complete Sample Code
+### 5.2 Complete Sample Code
 
 ```csharp
 using LlamaChat;              // LuminaOptions / LlamaChatService / ModelMode / LogLevel
@@ -220,4 +220,4 @@ await service.DisposeAsync();
 
 ---
 
-[← Configuration](Configuration-en)| [MCP Integration →](MCP Integration-en)
+[← Configuration](Configuration-en)| [MCP Integration →](MCP-Integration-en)
