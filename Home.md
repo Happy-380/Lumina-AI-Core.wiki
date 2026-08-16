@@ -1,5 +1,10 @@
 # Lumina AI Core 文档中心
 
+## 🌐 语言
+**[中文](Home) | [English](Home-en)**
+
+---
+
 欢迎来到 Lumina AI Core 的完整技术文档。这里涵盖了从环境搭建到深度集成的所有细节。
 
 ---
