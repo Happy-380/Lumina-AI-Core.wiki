@@ -5,9 +5,10 @@
 - **Windows** (relies on Win32 API memory queries and console ANSI colors)
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 - Recommended RAM:
-  - Fast (1.7B): ≥ 8 GB
-  - Balanced (4B): ≥ 16 GB
-  - Quality (8B): ≥ 24 GB (the program will automatically calculate context length based on available memory)
+  - Fast (1.7B): ≥ 2 GB
+  - Balanced (4B): ≥ 4 GB
+  - Quality (8B): ≥ 8 GB 
+the program will automatically calculate context length based on available memory.
 
 ---
 
@@ -51,9 +52,9 @@ On first startup, it will automatically launch llama-server (initializing contex
 
 ---
 
-💬 Usage
+## 💬 Usage
 
-Chat
+### Chat
 
 After startup, type your input to chat directly. Before each conversation turn, you'll be asked to choose a response role:
 
@@ -64,7 +65,7 @@ Select response role: 1) Ewin  2) Miya-Bonsai  [Enter defaults to Miya-Bonsai]
 · Ewin: Direct model output, no style transfer.
 · Miya-Bonsai: Model response is passed through Qwen2.5-0.5B to convert to Miya style (colloquial, cute, slightly playful).
 
-Built-in Commands
+### Built-in Commands
 
 Command Description
 /mode fast|balanced|quality Switch model mode (restarts the corresponding llama-server)
@@ -73,7 +74,7 @@ Command Description
 /stats View semantic cache statistics
 exit Exit the program (automatically cleans up llama-server / MCP processes)
 
-UI Language
+## UI Language
 
 The UI defaults to your system's current language (Chinese → Chinese, others → English). Three control methods:
 
@@ -85,7 +86,7 @@ All UI prompts, service status messages, and confirmation dialogs will switch wi
 
 ---
 
-Command-line Arguments
+## Command-line Arguments
 
 ```bash
 # Specify initial model mode
@@ -101,4 +102,4 @@ Lumina-AI.exe --history history.json
 
 ---
 
-← Home | Configuration →
+[← Home](Home-en) | [Configuration →](Configuration-en)
