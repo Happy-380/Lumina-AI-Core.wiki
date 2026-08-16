@@ -49,7 +49,4 @@ Lumina-AI/
 
 ---
 
-
----
-
 [返回顶部](#) | [快速开始 →](Getting-Started)
