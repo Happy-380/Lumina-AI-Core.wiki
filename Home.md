@@ -42,6 +42,7 @@ Lumina-AI/
 ├── I18n.cs                        # 中英文双语工具（语言检测 / 翻译 / 解析）
 ├── StyleTransferService.cs       # Miya 语言风格转换服务（增量生成 + 语义漂移停止）
 ├── CharacterIdentityService.cs   # 角色身份模板（埃文 / 米娅）
+├── McpToolSelector.cs            # MCP工具建议
 ├── llama/                        # llama.cpp 运行时 + 模型（构建时复制到输出目录）
 │   ├── llama-server.exe          # 推理服务器
 │   ├── Bonsai-1.7B.gguf          # Fast 模式
