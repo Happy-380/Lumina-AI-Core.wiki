@@ -20,6 +20,7 @@ var options = new LuminaOptions
     RelevanceCheckRounds = 5,              // 相关性判断轮数
     RelevanceThreshold = 0.3,
     MaxToolCallIterations = 10,            // 工具调用循环上限
+    SelectedToolsPerRequest = 4,           // 智能工具预选数量（每次发给模型的工具数；0 = 禁用，回退发送全部工具）
     LlamaFolderName = "llama",             // llama.cpp 目录
     McpFolderName = "mcp",                 // MCP 目录
     McpExeName = "WindowsMcp.exe",
@@ -139,6 +140,7 @@ var options = new LuminaOptions
     MaxResponseTokens = 1024,
     EnableSemanticCache = true,
     RelevanceCheckRounds = 5,
+    SelectedToolsPerRequest = 4,        // 智能工具预选数量（默认 4，0 = 回退全量）
 
     // 确认回调：AI 操控电脑 / 危险操作时触发。
     // 在 WinForms / WPF 中可换成 MessageBox 等弹窗；返回 true 才允许执行。
@@ -217,6 +219,11 @@ while (true)
 // ============================================================
 await service.DisposeAsync();
 ```
+---
+
+> **智能工具选择**：默认每次只发送预选的 4 个工具（含完整参数）给模型，约节省 **94%** 的 tools token
+> （8250 → 574 tokens/请求）。模型可通过 `list_tools` / `get_tool_usage` 按需查看全部工具概述或单个工具用法。
+> 设置为 `0` 可关闭智能选择，回退为发送全部工具。
 
 ---
 
