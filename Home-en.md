@@ -43,6 +43,7 @@ Lumina-AI/
 ├── I18n.cs                        # Bilingual utilities (language detection / translation / parsing)
 ├── StyleTransferService.cs       # Miya style transfer (incremental generation + semantic drift stopping)
 ├── CharacterIdentityService.cs   # Character identity templates (Ewin / Miya)
+├── McpToolSelector.cs            # MCP tools
 ├── llama/                        # llama.cpp runtime + models (copied to output dir on build)
 │   ├── llama-server.exe          # Inference server
 │   ├── Bonsai-1.7B.gguf          # Fast mode
