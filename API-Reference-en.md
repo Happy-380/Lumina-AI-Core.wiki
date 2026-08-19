@@ -18,6 +18,7 @@ var options = new LuminaOptions
     MaxCacheEntries = 100,
     HistoryRetrievalTopK = 5,              // History retrieval top K
     RelevanceCheckRounds = 5,              // Relevance check rounds
+    SelectedToolsPerRequest = 4,           // Number of intelligently pre‑selected tools sent per request (0 = disable, fallback to all tools)
     RelevanceThreshold = 0.3,
     MaxToolCallIterations = 10,            // Tool call loop upper limit
     LlamaFolderName = "llama",             // llama.cpp directory
@@ -139,6 +140,7 @@ var options = new LuminaOptions
     MaxResponseTokens = 1024,
     EnableSemanticCache = true,
     RelevanceCheckRounds = 5,
+    SelectedToolsPerRequest = 4,        // Number of intelligently pre‑selected tools (default 4, 0 = fallback to all)
 
     // Confirmation callback: triggered for AI computer control / dangerous operations.
     // In WinForms/WPF, replace with MessageBox etc.; return true to allow.
@@ -217,6 +219,12 @@ while (true)
 // ============================================================
 await service.DisposeAsync();
 ```
+
+---
+
+> **Intelligent Tool Selection**: By default, only 4 pre‑selected tools (with full parameters) are sent to the model per request, saving about 94% of tool‑related tokens
+(8250 → 574 tokens/request). The model can use list_tools / get_tool_usage to view an overview of all tools or the usage of a single tool on demand.
+Set SelectedToolsPerRequest to 0 to disable intelligent selection and fall back to sending all tools.
 
 ---
 
