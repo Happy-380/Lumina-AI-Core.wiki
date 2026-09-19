@@ -16,10 +16,11 @@ the program will automatically calculate context length based on available memor
 
 ### Prepare Resource Files
 
-After cloning this repository, download `llama.zip.001`, `llama.zip.002`, and `mcp.zip` from the `Release` page.
+After cloning this repository, download `models.zip.001`, `models.zip.002`, `Lumina-Engine.zip` and `mcp.zip` from the `Release` page.
 
-1. Double-click `llama.zip.001` to extract the `llama` folder and place it in the project root.
+1. Double-click `models.zip.001` to extract the `models` folder and place it in the project root.
 2. Double-click `mcp.zip` to extract the `mcp` folder and place it in the project root.
+3. Double-click `Lumina-Engine.zip` to extract the `Lumina-Engine` folder and place it in the project root.
 
 The final folder structure should match the one shown on the [Home](Home-en) page.
 
