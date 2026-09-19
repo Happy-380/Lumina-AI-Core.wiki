@@ -35,16 +35,17 @@
 
 ```
 Lumina-AI/
-├── Lumina-AI.csproj              # 项目文件（net8.0）
-├── Lumina-AI.sln                 # 解决方案
-├── Program.cs                    # 入口 + 核心服务（LlamaChatService、上下文/缓存/检索器）
+├── Lumina-AI.csproj               # 项目文件（net8.0）
+├── Lumina-AI.sln                  # 解决方案
+├── Program.cs                     # 入口 + 核心服务（LlamaChatService、上下文/缓存/检索器）
 ├── LuminaOptions.cs               # 可调配置（宿主注入回调/事件，类库 API）
-├── I18n.cs                        # 中英文双语工具（语言检测 / 翻译 / 解析）
 ├── StyleTransferService.cs       # Miya 语言风格转换服务（增量生成 + 语义漂移停止）
 ├── CharacterIdentityService.cs   # 角色身份模板（埃文 / 米娅）
 ├── McpToolSelector.cs            # MCP工具建议
-├── llama/                        # llama.cpp 运行时 + 模型（构建时复制到输出目录）
-│   ├── llama-server.exe          # 推理服务器
+├── LlamaEngine.cs                # 新的 Lumina-Engine 内核
+├── Lumina-Engine/                # Lumina-Engine 运行时
+│   ├── ...
+├── models
 │   ├── Bonsai-1.7B.gguf          # Fast 模式
 │   ├── Bonsai-4B.gguf            # Balanced 模式（默认）
 │   ├── Bonsai-8B.gguf            # Quality 模式
