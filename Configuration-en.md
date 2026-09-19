@@ -20,7 +20,7 @@ All tunable parameters are centralized in the `LuminaOptions` class (`LuminaOpti
 
 ---
 
-## 🔌 Port Mapping
+## 🔌 Port Mapping (Deprecated, used only in Build 5 and Build 9)
 
 | Port | Purpose |
 | --- | --- |
