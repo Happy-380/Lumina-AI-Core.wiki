@@ -16,10 +16,11 @@
 
 ### 准备资源文件
 
-克隆此仓库后，请下载 `Release` 中的 `llama.zip.001`，`llama.zip.002` 和 `mcp.zip`。
+克隆此仓库后，请下载 `Release` 中的 `models.zip.001`，`models.zip.002`, `Lumina-Engine.zip` 和 `mcp.zip`。
 
-1. 双击打开 `llama.zip.001`，解压出其中的 `llama` 文件夹并放置在项目的根目录。
+1. 双击打开 `models.zip.001`，解压出其中的 `models` 文件夹并放置在项目的根目录。
 2. 双击打开 `mcp.zip`，解压出其中的 `mcp` 文件夹，也放置在项目根目录。
+3. 双击打开 `Lumina-Engine.zip`，解压出其中的 `Lumina-Engine` 文件夹，也放置在项目根目录。
 
 最终文件夹结构应与 [Home](Home) 页展示的目录结构一致。
 
