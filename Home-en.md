@@ -34,25 +34,24 @@ Welcome to the complete technical documentation for Lumina AI Core. This covers 
 ## 📁 Directory Structure
 
 ```
-
 Lumina-AI/
 ├── Lumina-AI.csproj              # Project file (net8.0)
-├── Lumina-AI.sln                 # Solution file
+├── Lumina-AI.sln                 # Solution
 ├── Program.cs                    # Entry point + core services (LlamaChatService, context/cache/retriever)
-├── LuminaOptions.cs               # Configurable options (host injection callbacks/events, library API)
-├── I18n.cs                        # Bilingual utilities (language detection / translation / parsing)
-├── StyleTransferService.cs       # Miya style transfer (incremental generation + semantic drift stopping)
+├── LuminaOptions.cs              # Tunable configuration (host injection callbacks/events, library API)
+├── StyleTransferService.cs       # Miya language style transfer service (incremental generation + semantic drift stop)
 ├── CharacterIdentityService.cs   # Character identity templates (Ewin / Miya)
-├── McpToolSelector.cs            # MCP tools
-├── llama/                        # llama.cpp runtime + models (copied to output dir on build)
-│   ├── llama-server.exe          # Inference server
+├── McpToolSelector.cs            # MCP tool
+├── LlamaEngine.cs                # New Lumina-Engine kernel
+├── Lumina-Engine/                # Lumina-Engine runtime
+│   ├── ...
+├── models
 │   ├── Bonsai-1.7B.gguf          # Fast mode
 │   ├── Bonsai-4B.gguf            # Balanced mode (default)
 │   ├── Bonsai-8B.gguf            # Quality mode
 │   └── Qwen2.5-0.5B-Q4_K_M.gguf  # Style transfer model
 └── mcp/
-└── WindowsMcp.exe            # MCP server (Windows control tools)
-
+    └── WindowsMcp.exe            # MCP server (Windows manipulation tools)
 ```
 
 ---
